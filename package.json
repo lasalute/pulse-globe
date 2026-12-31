@@ -1,0 +1,29 @@
+{
+  "name": "pulse-globe",
+  "version": "1.0.0",
+  "description": "PulseGlobe 球览 - 全球要闻3D地球仪",
+  "main": "electron/main.js",
+  "author": "PulseGlobe",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "electron .",
+    "icon": "node scripts/generate-icon.mjs",
+    "package": "node scripts/package-and-install.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "fast-xml-parser": "^4.5.1",
+    "iconv-lite": "^0.6.3",
+    "three": "^0.172.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.3.6",
+    "electron": "^33.3.1",
+    "vite": "^6.0.7"
+  }
+}
